@@ -2,7 +2,7 @@
 
 Timerbench measures Go timer delivery latency across a range of requested
 durations, exposing the timer floor, precision, and coalescing behavior of
-the underlying OS.
+the runtime and underlying OS.
 
 To install:
 
